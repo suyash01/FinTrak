@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/fintrak/client v0.0.0
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
