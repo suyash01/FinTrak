@@ -17,7 +17,7 @@ ARG VERSION=dev
 RUN cd tui && CGO_ENABLED=0 go build -ldflags="-s -w -X main.version=${VERSION}" -o /fintrak-tui .
 
 # --- Runtime Stage ---
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates tzdata \
     && addgroup -S appgroup && adduser -S appuser -G appgroup \
